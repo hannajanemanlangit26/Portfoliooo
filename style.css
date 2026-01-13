@@ -1,0 +1,294 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* BODY */
+body {
+    background: linear-gradient(to right, #f5f7fa, #c3cfe2);
+    color: #333;
+    line-height: 1.6;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+    padding: 40px 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* PROFILE IMAGE */
+.profile-img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid white;
+    transition: transform 0.3s ease;
+}
+
+.profile-img:hover {
+    transform: scale(1.1);
+}
+
+/* HEADER NAME */
+header h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* NAVIGATION */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    position: relative;
+}
+
+nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #ffd700;
+    left: 0;
+    bottom: -5px;
+    transition: width 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* SECTIONS */
+.section {
+    padding: 60px 0;
+}
+
+/* SECTION HEADINGS */
+.section h2 {
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: #1e3c72;
+    position: relative;
+}
+
+.section h2::after {
+    content: '';
+    width: 60px;
+    height: 4px;
+    background: #6c36b3;
+    display: block;
+    margin: 10px auto 0;
+    border-radius: 10px;
+}
+
+/* ABOUT */
+#about p {
+    font-size: 1rem;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+/* PROJECTS / SKILLS */
+.project {
+    background: white;
+    padding: 30px;
+    margin: 20px auto;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+}
+
+.project:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.project h3 {
+    color: #2a5298;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* CONTACT */
+#contact p {
+    text-align: center;
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+/* FOOTER */
+footer {
+    background: #1e3c72;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+}
+
+footer p {
+    font-size: 0.9rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+}
+/* SKILLS BOX */
+.skills-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+/* INDIVIDUAL SKILL CARD */
+.skill-card {
+    background: linear-gradient(135deg, #ffffff, #f0f4ff);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    font-weight: 600;
+    color: #1e3c72;
+    letter-spacing: 1px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+/* HOVER EFFECT */
+.skill-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.25);
+}
+/* RESUME SECTION */
+.resume-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.resume-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.resume-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.25);
+}
+
+.resume-card h3 {
+    color: #1e3c72;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.resume-card ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.resume-card ul li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 0.95rem;
+}
+
+/* RESUME BUTTON */
+.resume-btn {
+    text-align: center;
+    margin-top: 40px;
+}
+/* ICON STYLING */
+.skill-card i {
+    font-size: 2.5rem;
+    color: #662a97;
+    margin-bottom: 15px;
+}
+
+.skill-card h4 {
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+#contact i {
+    color: #6c42bb;
+    margin-right: 10px;
+}
+
+.resume-card h3 i {
+    margin-right: 10px;
+    color: #652fac;
+}
+/* ABOUT BOX STYLE */
+.about-box {
+    background: linear-gradient(135deg, #c98c8c, #f0f4ff);
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    max-width: 900px;
+    margin: 0 auto;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+.about-box p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 15px;
+    text-align: center;
+}
